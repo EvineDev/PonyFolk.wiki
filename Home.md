@@ -14,8 +14,8 @@ https://www.youtube.com/watch?v=mQLwtYzGRUc
 ###Semi Stable Functions
 
 grid.lua (Not CURRENTLY)
-- translateToIso translate a screen coordinate to tile coordinate
-- translateToSceen Does the opposite.
+- translateToIso() translate a screen coordinate to tile coordinate
+- translateToSceen() Does the opposite.
 
 main.lua
 - heart.hotload() I use it as a replacement for "require" to be able to reload files without restarting.
