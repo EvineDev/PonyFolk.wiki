@@ -4,7 +4,7 @@ Tile minimum spec
 <https://u.pomf.io/nhwvzz.png>
 
 The coordinate system is based from the middle and X positive is down to the right, Y positive is down to the left. Z is straight up. Origin is in the middle of the screen
-<https://u.pomf.io/wjdqpy.png>
+<https://u.pomf.io/lovsds.png>
 
 grid.lua (Not CURRENTLY)
 - translateToIso translate a screen coordinate to tile coordinate
