@@ -6,6 +6,10 @@ Tile minimum spec
 The coordinate system is based from the middle and X positive is down to the right, Y positive is down to the left. Z is straight up. Origin is in the middle of the screen
 <https://u.pomf.io/lovsds.png>
 
+Wall height is 3.7 tiles
+
+###Asset System
+https://www.youtube.com/watch?v=mQLwtYzGRUc
 
 ###Semi Stable Functions
 
