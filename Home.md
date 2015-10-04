@@ -13,7 +13,9 @@ https://www.youtube.com/watch?v=mQLwtYzGRUc
 
 ###Semi Stable Functions
 
-grid.lua (Not CURRENTLY)
+grid.lua
+- grid.mouse.x mouse coordinate on the tiles
+- grid.mouse.y 
 - translateToIso() translate a screen coordinate to tile coordinate
 - translateToSceen() Does the opposite.
 
@@ -26,6 +28,8 @@ mouse.lua
 - Functions in there maps the raw mouse positions from LÖVE to the canvas where the game is rendered. (hard coded to 1920x1080 currently)
 - mouse.x
 - mouse.y
+- mouse.left True if the left mouse button is down
+- mouse.right
 
 Debug.lua
 - print() is overwritten to print into the program. (Instead of the console)
@@ -40,13 +44,14 @@ programwalk.lua
 
 ui.lua
 - ui.graph() Draws the contents of an array as a graph
-- ui.slider() simple slider that takes value and returns a value
+- ui.slider() simple slider that takes value and returns a value (Only works on the game canvas)
 
 vector.lua
 - Should be trashed.
 
 viewport.lua
 - Drawing the canvas to the screen
+- viewport.fullCanvas The canvas object that the game is rendered to.
 
 window.lua
 - Contains window start up code, and some keyboard toggles
