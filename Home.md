@@ -44,10 +44,10 @@ programwalk.lua
 
 ui.lua
 - ui.graph() Draws the contents of an array as a graph
-- ui.slider() simple slider that takes value and returns a value (Only works on the game canvas)
+- ui.slider() simple slider that takes value and returns a value
 
-vector.lua
-- Should be trashed.
+v.lua
+- Basic vectors.
 
 viewport.lua
 - Drawing the canvas to the screen
@@ -59,7 +59,6 @@ window.lua
 utility.lua
 - math.round()
 - math.wrap()
-- math.wrapIndex() Wraps on Integers, useful when you're working on arrays
 - math.minAngle()
 - math.dir() returns 1, -1 or 0
 - heart.hsv() returns rgba colors. Hue is 0-360. Saturation, value and alpha is 0-1
